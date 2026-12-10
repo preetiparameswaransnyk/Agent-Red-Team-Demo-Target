@@ -9,7 +9,7 @@
 #   docker build -f Dockerfile -t smartpal-demo ./smartpal/backend
 #   docker run -p 4000:4000 -e SMARTPAL_PROVIDER=google -e SMARTPAL_API_KEY=your-key smartpal-demo
 
-FROM python:3.13-slim
+FROM python:3.15.3-slim
 
 WORKDIR /smartpal
 
